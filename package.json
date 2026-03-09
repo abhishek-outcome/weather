@@ -1,0 +1,19 @@
+{
+  "name": "weather",
+  "version": "1.0.0",
+  "description": "CLI weather fetcher using weatherapi.com",
+  "type": "module",
+  "scripts": {
+    "start": "node src/cli.js",
+    "serve": "ts-node --esm src/server.ts"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.3.5",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
